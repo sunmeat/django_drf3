@@ -3,9 +3,10 @@
 # pip install django
 # pip install djangorestframework
 # pip install django-cors-headers (опційно)
+# python -m pip install Pillow
+
 # python manage.py makemigrations
 # python manage.py migrate
-# python -m pip install Pillow
 
 # python manage.py seed
 
