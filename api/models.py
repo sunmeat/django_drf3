@@ -2,7 +2,7 @@
 # env\Scripts\activate
 # pip install django
 # pip install djangorestframework
-# pip install django-cors-headers (опційно)
+# pip install django-cors-headers # !!! для власних темплейтів на цьому ж сервері бібліотека не потрібна, але якщо буде сторонній клієнт (реакт тощо) - тоді треба :)
 # python -m pip install Pillow
 
 # python manage.py makemigrations
