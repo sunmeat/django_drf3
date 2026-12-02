@@ -4,7 +4,7 @@ from rest_framework import status
 from rest_framework.permissions import IsAdminUser, IsAuthenticatedOrReadOnly
 from django.shortcuts import get_object_or_404
 
-from .models import Artist, Album, Track, Genre
+from api.models import Artist, Album, Track, Genre
 
 # ====================== ВИКОНАВЦІ ======================
 
