@@ -1,4 +1,4 @@
-# https://api.deezer.com/playlist/10423097922
+# https://api.deezer.com/playlist/8262372262
 
 import requests
 
@@ -11,7 +11,7 @@ class Command(BaseCommand):
 
     def handle(self, *args, **kwargs):
 
-        playlist_id = "10423097922"
+        playlist_id = "8262372262"
         url = f"https://api.deezer.com/playlist/{playlist_id}"
 
         response = requests.get(url)
